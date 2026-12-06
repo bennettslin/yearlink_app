@@ -36,7 +36,7 @@
     "react-router-dom": "^5.2.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.15.0",
+    "@babel/core": "^7.29.17",
     "@babel/eslint-parser": "^7.15.0",
     "@babel/plugin-transform-runtime": "^7.15.0",
     "@babel/preset-env": "^7.15.0",
@@ -45,13 +45,13 @@
     "eslint-plugin-import": "^2.24.1",
     "eslint-plugin-react": "^7.24.0",
     "esm": "^3.2.25",
-    "gatsby": "^3.12.0",
+    "gatsby": "^5.16.1",
     "gatsby-plugin-manifest": "^3.12.0",
     "gatsby-plugin-react-helmet": "^4.12.0",
     "gatsby-plugin-remove-trailing-slashes": "^3.12.0",
     "gatsby-plugin-s3": "^0.3.8",
     "gatsby-plugin-sass": "^4.14.0",
-    "jsdom": "^16.7.0",
+    "jsdom": "^31.0.1",
     "sass": "^1.42.1",
     "webpack": "^5.51.1"
   }
